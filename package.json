@@ -1,0 +1,58 @@
+{
+  "name": "@ds-lang/monaco-editor",
+  "version": "1.1.1",
+  "description": "The DS editor kit for Monaco: Desert Sage (DS) rulesets in the host's Monaco editor, with the DS compiler in the browser for live diagnostics, ds lsp, and recordings with their replay and inspect views",
+  "license": "BSD-4-Clause OR AGPL-3.0-or-later",
+  "homepage": "https://ds-lang.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/desert-sage/ds-monaco-editor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/desert-sage/ds-monaco-editor/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./compiler-worker": "./src/compiler-worker.mjs",
+    "./lsp-worker": "./src/lsp-worker.mjs",
+    "./lsp-server": "./src/node/ds-lsp.mjs"
+  },
+  "files": [
+    "src/",
+    "dist/",
+    "LICENSE",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:browser": "playwright test",
+    "build": "node build.mjs"
+  },
+  "peerDependencies": {
+    "@ds-lang/ds": "1.1.1",
+    "@ds-lang/tools": "1.1.1",
+    "monaco-editor": ">=0.45.0"
+  },
+  "peerDependenciesMeta": {
+    "@ds-lang/tools": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@ds-lang/editor-core": "1.1.1"
+  },
+  "devDependencies": {
+    "@ds-lang/ds": "1.1.1",
+    "@ds-lang/tools": "1.1.1",
+    "@playwright/test": "1.65.1",
+    "esbuild": "0.25.12",
+    "monaco-editor": "0.52.2"
+  }
+}
