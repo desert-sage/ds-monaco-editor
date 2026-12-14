@@ -36,8 +36,8 @@
     "build": "node build.mjs"
   },
   "peerDependencies": {
-    "@ds-lang/ds": "1.1.1",
-    "@ds-lang/tools": "1.1.1",
+    "@ds-lang/ds": "1.1.2",
+    "@ds-lang/tools": "1.1.2",
     "monaco-editor": ">=0.45.0"
   },
   "peerDependenciesMeta": {
@@ -46,11 +46,11 @@
     }
   },
   "dependencies": {
-    "@ds-lang/editor-core": "1.1.1"
+    "@ds-lang/editor-core": "1.1.2"
   },
   "devDependencies": {
-    "@ds-lang/ds": "1.1.1",
-    "@ds-lang/tools": "1.1.1",
+    "@ds-lang/ds": "1.1.2",
+    "@ds-lang/tools": "1.1.2",
     "@playwright/test": "1.65.1",
     "esbuild": "0.25.12",
     "monaco-editor": "0.52.2"
