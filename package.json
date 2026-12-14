@@ -1,6 +1,6 @@
 {
   "name": "@ds-lang/monaco-editor",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "The DS editor kit for Monaco: Desert Sage (DS) rulesets in the host's Monaco editor, with the DS compiler in the browser for live diagnostics, ds lsp, and recordings with their replay and inspect views",
   "license": "BSD-4-Clause OR AGPL-3.0-or-later",
   "homepage": "https://ds-lang.org",
